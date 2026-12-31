@@ -1,4 +1,4 @@
-# Viktoria Ferstl
+# Viktoria Fe
 
 Hi! I’m Viky, a Software Engineer from Austria working mostly with TypeScript. I care about building accessible, thoughtful web experiences and enjoy supporting aspiring developers as they grow.
 
